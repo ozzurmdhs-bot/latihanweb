@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimasi | KREASIVA</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg kv-nav sticky-top">
+ <div class="container">
+  <a class="kv-brand" href="index.html">KREASIVA</a>
+  <span class="small text-muted ms-3 d-none d-xl-inline">Creative Design &amp; Digital Studio</span>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto gap-lg-3"><li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li><li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li><li class="nav-item"><a class="nav-link" href="portofolio.html">Portofolio</a></li><li class="nav-item"><a class="nav-link active" href="estimasi.html">Estimasi</a></li><li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li></ul></div>
+ </div>
+</nav>
+<main class="container py-5">
+
+<h1 class="h2 text-center mb-4">Hitung Estimasi Biaya Proyek</h1>
+<div class="row g-4">
+ <div class="col-lg-6"><div class="kv-card p-4">
+  <h2 class="h5">1. Pilih Paket</h2>
+  <select id="paket" class="form-select mb-4"><option value="logo">Paket Logo dan Identitas</option><option value="landing" selected>Paket Landing Page</option><option value="website">Paket Website UMKM</option></select>
+  <h2 class="h5">2. Pilih Add-on (jumlah 0&ndash;10)</h2><div class="row align-items-center mb-2"><label class="col-7" for="kartu">Desain kartu nama</label><div class="col-2"><input type="number" id="kartu" class="form-control addon" min="0" max="10" value="0" data-harga="250000"></div><div class="col-3 text-end text-muted small">Rp250.000</div></div><div class="row align-items-center mb-2"><label class="col-7" for="media">Template media sosial (10 desain)</label><div class="col-2"><input type="number" id="media" class="form-control addon" min="0" max="10" value="0" data-harga="600000"></div><div class="col-3 text-end text-muted small">Rp600.000</div></div><div class="row align-items-center mb-2"><label class="col-7" for="halaman">Halaman tambahan website</label><div class="col-2"><input type="number" id="halaman" class="form-control addon" min="0" max="10" value="0" data-harga="300000"></div><div class="col-3 text-end text-muted small">Rp300.000</div></div><div class="row align-items-center mb-2"><label class="col-7" for="revisi">Revisi tambahan</label><div class="col-2"><input type="number" id="revisi" class="form-control addon" min="0" max="10" value="0" data-harga="150000"></div><div class="col-3 text-end text-muted small">Rp150.000</div></div>
+  <div class="form-check my-3"><input class="form-check-input" type="checkbox" id="prioritas"><label class="form-check-label" for="prioritas">Layanan prioritas (+20%)</label></div>
+  <div class="row g-2 align-items-center"><label class="col-auto fw-semibold" for="promo">Kode promo:</label><div class="col"><input id="promo" class="form-control" placeholder="UMKMBABEL"></div><div class="col-auto"><button id="btnHitung" type="button" class="btn btn-kv">Hitung Estimasi</button></div></div>
+  <p id="promoInfo" class="small mt-2 mb-0" role="status"></p>
+ </div></div>
+ <div class="col-lg-6"><div class="kv-sum">
+  <h2 class="h5 mb-3">Ringkasan Estimasi</h2>
+  <dl class="kv-dl"><dt>Subtotal</dt><dd id="rSub"></dd><dt>Prioritas (20%)</dt><dd id="rPri"></dd><dt>Diskon promo (10%)</dt><dd id="rDis"></dd>
+  <dt class="kv-total">Total</dt><dd class="kv-total" id="rTotal"></dd><dt>Estimasi durasi</dt><dd id="rHari"></dd><dt>Total revisi</dt><dd id="rRev"></dd></dl>
+  <a href="kontak.html" id="lanjut" class="btn btn-kv w-100 mt-3">Lanjut isi brief</a>
+ </div></div>
+</div>
+</main>
+<footer class="kv-foot py-3">
+ <footer class="kv-foot py-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span>KREASIVA | Creative Design &amp; Digital Studio</span>
+
+        <div class="footer-social">
+            <a href="https://instagram.com/Kreasivaedit_" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="mailto:Kreasivaedit@gmail.com" aria-label="Email">
+                <i class="bi bi-envelope-fill"></i>
+            </a>
+
+            <a href="kontak.html" aria-label="Kontak">
+                <i class="bi bi-telephone-fill"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/estimasi.js"></script>
+</body>
+</html>

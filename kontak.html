@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak | KREASIVA</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg kv-nav sticky-top">
+ <div class="container">
+  <a class="kv-brand" href="index.html">KREASIVA</a>
+  <span class="small text-muted ms-3 d-none d-xl-inline">Creative Design &amp; Digital Studio</span>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto gap-lg-3"><li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li><li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li><li class="nav-item"><a class="nav-link" href="portofolio.html">Portofolio</a></li><li class="nav-item"><a class="nav-link" href="estimasi.html">Estimasi</a></li><li class="nav-item"><a class="nav-link active" href="kontak.html">Kontak</a></li></ul></div>
+ </div>
+</nav>
+<main class="container py-5">
+
+<div class="text-center mb-4"><h1 class="h2">Ceritakan Kebutuhan Proyek Anda</h1><p class="text-muted">Lengkapi brief agar tim kami memahami kebutuhan bisnis Anda.</p></div>
+<div class="row g-4">
+ <div class="col-lg-7"><form id="formBrief" class="kv-card p-4" novalidate>
+  <h2 class="h5 mb-3">Form Brief Proyek</h2>
+  <div class="row g-3">
+   <div class="col-md-6"><label class="form-label" for="nama">Nama lengkap</label><input id="nama" class="form-control" placeholder="Masukkan nama" required minlength="3"><div class="invalid-feedback">Isi nama lengkap (minimal 3 huruf).</div></div>
+   <div class="col-md-6"><label class="form-label" for="email">Email</label><input id="email" type="email" class="form-control" placeholder="nama@email.com" required><div class="invalid-feedback">Masukkan email yang valid, contoh nama@email.com.</div></div>
+   <div class="col-md-6"><label class="form-label" for="telepon">Nomor telepon</label><input id="telepon" type="tel" class="form-control" placeholder="08xxxxxxxxxx" required pattern="(\+62|62|0)8[0-9]{8,12}"><div class="invalid-feedback">Masukkan nomor HP Indonesia, contoh 081234567890.</div></div>
+   <div class="col-md-6"><label class="form-label" for="usaha">Jenis usaha</label><select id="usaha" class="form-select" required><option value="">Pilih jenis usaha</option><option>Kuliner</option><option>Fashion</option><option>Jasa (bengkel, laundry, dll.)</option><option>Pendidikan</option><option>Retail</option><option>Lainnya</option></select><div class="invalid-feedback">Pilih jenis usaha.</div></div>
+   <div class="col-md-6"><label class="form-label" for="anggaran">Anggaran (Rp)</label><input id="anggaran" type="number" class="form-control" placeholder="Minimal Rp500.000" required min="500000"><div class="invalid-feedback">Anggaran minimal Rp500.000.</div></div>
+   <div class="col-12"><label class="form-label" for="deskripsi">Deskripsi kebutuhan (minimal 30 karakter)</label><textarea id="deskripsi" class="form-control" rows="4" placeholder="Tuliskan kebutuhan proyek Anda..." required minlength="30"></textarea><div class="invalid-feedback">Deskripsi minimal 30 karakter.</div><small class="text-muted d-block text-end" id="hitungKar">0/30</small></div>
+   <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="setuju" required><label class="form-check-label small" for="setuju">Saya menyetujui data digunakan untuk menindaklanjuti brief.</label><div class="invalid-feedback">Centang persetujuan untuk melanjutkan.</div></div></div>
+   <div class="col-12"><button type="submit" class="btn btn-kv">Kirim Brief</button></div>
+  </div></form></div>
+ <div class="col-lg-5"><div class="kv-sum">
+  <h2 class="h5 mb-3">Informasi Kontak</h2>
+  <dl class="kv-dl2"><dt>Email</dt><dd><a href="mailto:Kreasivaedit@gmail.com">Kreasivaedit@gmail.com</a></dd><dt>Telepon</dt><dd>+62 852-9545-7573</dd><dt>Lokasi</dt><dd>Polman Babel</dd><dt>Media sosial</dt><dd><a href="https://instagram.com/Kreasivaedit_" target="_blank" rel="noopener">@Kreasivaedit_</a></dd></dl>
+  <iframe class="w-100 rounded-3 border-0" height="200" loading="lazy" title="Peta lokasi" src="https://www.google.com/maps?q=Politeknik+Manufaktur+Negeri+Bangka+Belitung&amp;output=embed"></iframe>
+ </div></div>
+</div>
+<div class="modal fade" id="modalOk" tabindex="-1" aria-labelledby="okJudul" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content kv-modal">
+ <div class="modal-header"><h2 class="modal-title h5" id="okJudul">Brief tersimpan</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+ <div class="modal-body"><p>Terima kasih, <strong id="okNama"></strong>. Brief Anda sudah tersimpan. Kirim sekarang agar tim kami bisa menindaklanjuti:</p><pre id="okRingkas" class="small bg-light p-3 rounded-3" style="white-space:pre-wrap"></pre></div>
+ <div class="modal-footer"><a id="okWa" class="btn btn-kv" target="_blank" rel="noopener">Kirim via WhatsApp</a><a id="okMail" class="btn btn-outline-kv">Kirim via Email</a></div>
+</div></div></div>
+</main>
+<footer class="kv-foot py-3">
+ 
+<footer class="kv-foot py-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span>KREASIVA | Creative Design &amp; Digital Studio</span>
+
+        <div class="footer-social">
+            <a href="https://instagram.com/Kreasivaedit_" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="mailto:Kreasivaedit@gmail.com" aria-label="Email">
+                <i class="bi bi-envelope-fill"></i>
+            </a>
+
+            <a href="kontak.html" aria-label="Kontak">
+                <i class="bi bi-telephone-fill"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/kontak.js"></script>
+</body>
+</html>
