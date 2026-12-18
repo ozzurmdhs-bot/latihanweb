@@ -1,0 +1,422 @@
+/* =====================================================
+   KREASIVA - CREATIVE DESIGN & DIGITAL STUDIO
+   File      : style.css
+   Fungsi    : Mengatur tampilan seluruh halaman website
+   ===================================================== */
+
+
+/* =====================================================
+   1. WARNA DAN PENGATURAN DASAR
+   ===================================================== */
+
+:root {
+    --navy: #1f3452;
+    --blue: #4a7dc0;
+    --pale: #eaf0f8;
+    --bg: #f6f8fc;
+    --line: #c9d4e5;
+    --muted: #6b7a90;
+}
+
+/* Pengaturan font dan warna utama website */
+body {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    background-color: #ffffff;
+    color: var(--navy);
+}
+
+/* Pengaturan judul */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* Warna teks tambahan */
+.text-muted {
+    color: var(--muted) !important;
+}
+
+
+/* =====================================================
+   2. NAVBAR / MENU NAVIGASI
+   ===================================================== */
+
+/* Tampilan utama navbar */
+.kv-nav {
+    background: #ffffff;
+    border-bottom: 1px solid var(--line);
+}
+
+/* Logo dan nama KREASIVA */
+.kv-brand {
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+/* Menu navigasi */
+.kv-nav-link {
+    color: var(--muted);
+    text-decoration: none;
+}
+
+/* Efek ketika menu diarahkan atau dipilih */
+.kv-nav-link:hover,
+.kv-nav-link:focus {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   3. TOMBOL WEBSITE
+   ===================================================== */
+
+/* Tombol utama */
+.btn-kv {
+    background: var(--navy);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 0.6rem 1.4rem;
+    font-weight: 600;
+}
+
+/* Efek hover tombol utama */
+.btn-kv:hover,
+.btn-kv:focus-visible {
+    background: var(--blue);
+    color: #ffffff;
+}
+
+/* Tombol dengan garis tepi */
+.btn-outline-kv {
+    border: 1px solid var(--navy);
+    color: var(--navy);
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Efek hover tombol outline */
+.btn-outline-kv:hover {
+    background: var(--navy);
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   4. TOMBOL FILTER PORTOFOLIO
+   ===================================================== */
+
+/* Tampilan tombol kategori */
+.btn-filter {
+    background: var(--pale);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: var(--navy);
+    padding: 0.4rem 1.2rem;
+}
+
+/* Kategori yang sedang aktif */
+.btn-filter.active {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+}
+
+
+/* =====================================================
+   5. HERO SECTION / BAGIAN UTAMA BERANDA
+   ===================================================== */
+
+/* Area utama halaman beranda */
+.kv-hero {
+    background: var(--bg);
+    border-radius: 32px;
+    padding: 3rem;
+}
+
+/* Ukuran area gambar pada hero */
+.kv-hero .kv-img {
+    min-height: 260px;
+}
+
+
+/* =====================================================
+   6. KARTU KONTEN DAN LAYANAN
+   ===================================================== */
+
+/* Tampilan dasar seluruh kartu */
+.kv-card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 1.5rem;
+    height: 100%;
+}
+
+/* Tautan di dalam kartu */
+.kv-link {
+    color: var(--navy);
+    text-decoration: none;
+}
+
+/* Efek hover pada kartu */
+.kv-link:hover {
+    border-color: var(--blue);
+    background: var(--bg);
+}
+
+
+/* =====================================================
+   7. GAMBAR WEBSITE DAN PORTOFOLIO
+   ===================================================== */
+
+/* Pengaturan dasar bingkai gambar */
+.kv-img {
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 150px;
+    background: linear-gradient(
+        135deg,
+        #dfe8f6,
+        #b9cdea
+    );
+}
+
+/* Pengaturan gambar agar memenuhi bingkai */
+.kv-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Pengaturan gambar kecil pada daftar item */
+.kv-item .kv-img {
+    width: 110px;
+    height: 110px;
+    min-height: 0;
+}
+
+/* =====================================================
+   UKURAN GAMBAR PAKET LAYANAN
+   ===================================================== */
+
+/* Paket Logo dan Identitas */
+.img-logo {
+    height: 160px;
+}
+
+/* Paket Landing Page */
+.img-landing {
+    height: 160px;
+}
+
+/* Paket Website UMKM */
+.img-website {
+    height: 160px;
+}
+
+/* Memastikan ukuran gambar paket memenuhi area */
+.kv-pkg .kv-img {
+    width: 100%;
+    height: 160px !important;
+    min-height: 160px !important;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.kv-pkg .kv-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+/* =====================================================
+   8. KARTU PAKET LAYANAN
+   ===================================================== */
+
+/* Posisi dan jarak kartu paket */
+.kv-pkg {
+    position: relative;
+    padding-top: 2rem;
+}
+
+/* Garis pembeda paket unggulan */
+.kv-pop {
+    border: 2px solid var(--blue);
+}
+
+/* Label paket paling populer */
+.kv-badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--blue);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+/* Harga pada kartu paket */
+.kv-price {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+
+/* =====================================================
+   9. TAHAPAN ALUR KERJA
+   ===================================================== */
+
+/* Kartu tahapan pengerjaan proyek */
+.kv-step {
+    background: var(--pale);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+/* =====================================================
+   10. INDIKATOR CAROUSEL
+   ===================================================== */
+
+/* Warna tombol indikator carousel */
+.kv-ind button {
+    background-color: var(--blue) !important;
+}
+
+
+/* =====================================================
+   11. RINGKASAN ESTIMASI BIAYA
+   ===================================================== */
+
+/* Kotak ringkasan biaya */
+.kv-sum {
+    border: 2px solid var(--blue);
+    border-radius: 28px;
+    padding: 2rem;
+}
+
+/* Susunan informasi dalam dua kolom */
+.kv-dl,
+.kv-dl2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem 1rem;
+    margin: 0;
+}
+
+/* Perataan nilai pada ringkasan */
+.kv-dl dd,
+.kv-dl2 dd {
+    margin: 0;
+    text-align: right;
+}
+
+/* Tampilan total biaya */
+.kv-total {
+    background: var(--pale);
+    padding: 0.6rem 0.8rem;
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+
+/* =====================================================
+   12. MODAL / JENDELA INFORMASI
+   ===================================================== */
+
+/* Membuat sudut modal membulat */
+.kv-modal {
+    border-radius: 20px;
+}
+
+
+/* =====================================================
+   13. FOOTER / BAGIAN BAWAH WEBSITE
+   ===================================================== */
+/* IKON SOSIAL MEDIA FOOTER */
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-social a {
+    color: var(--navy);
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: var(--blue);
+    transform: translateY(-3px);
+}
+
+/* Tampilan footer */
+.kv-foot {
+    background: var(--pale);
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* Tautan pada footer */
+.kv-foot a {
+    color: var(--muted);
+}
+
+
+/* =====================================================
+   14. FORMULIR BRIEF DAN KONTAK
+   ===================================================== */
+
+/* Efek ketika kolom formulir dipilih */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 0.2rem rgba(74, 125, 192, 0.25);
+}
+
+
+/* =====================================================
+   15. RESPONSIVE DESIGN / TAMPILAN HP
+   ===================================================== */
+
+/* Penyesuaian tampilan untuk layar kecil */
+@media (max-width: 575px) {
+
+    .kv-hero {
+        padding: 1.5rem;
+    }
+
+}
+
+
+/* =====================================================
+   16. PENGATURAN ANIMASI
+   ===================================================== */
+
+/* Mengurangi animasi jika pengguna memilih
+   pengaturan minim gerakan pada perangkatnya */
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
